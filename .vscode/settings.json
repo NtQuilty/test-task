@@ -15,22 +15,22 @@
   "editor.formatOnSave": true,
   "editor.formatOnType": false,
   "editor.insertSpaces": true,
-  "editor.tabSize": 2,
   "editor.rulers": [120],
+  "editor.tabSize": 2,
   "editor.trimAutoWhitespace": true,
 
   "eslint.enable": false,
-  "prettier.enable": false,
+
+  "explorer.fileNesting.patterns": {
+    ".gitignore": ".gitattributes, .editorconfig, .prettierignore",
+    "index.html": "*.svg",
+    "package.json": "package-lock.json, .npmrc, .nvmrc, pnpm-lock.yaml, yarn.lock, biome.json, tsconfig*.json, vite.config.ts, eslint.config.js",
+    "README*": "LICENSE*, CHANGELOG*, CONTRIBUTING*"
+  },
 
   "files.trimFinalNewlines": true,
   "files.trimTrailingWhitespace": true,
-
-  "explorer.fileNesting.patterns": {
-    "package.json": "package-lock.json, .npmrc, .nvmrc, pnpm-lock.yaml, yarn.lock, biome.json, tsconfig*.json, vite.config.ts, eslint.config.js",
-    ".gitignore": ".gitattributes, .editorconfig, .prettierignore",
-    "README*": "LICENSE*, CHANGELOG*, CONTRIBUTING*",
-    "index.html": "*.svg"
-  },
+  "prettier.enable": false,
 
   "typescript.tsdk": "node_modules/typescript/lib"
 }
