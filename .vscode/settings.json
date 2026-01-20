@@ -2,6 +2,9 @@
   "[javascript][typescript][typescriptreact][javascriptreact][json][jsonc]": {
     "editor.defaultFormatter": "biomejs.biome"
   },
+  "[typescriptreact]": {
+    "editor.defaultFormatter": "biomejs.biome"
+  },
 
   "biome.enabled": true,
 

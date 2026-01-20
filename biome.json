@@ -28,6 +28,15 @@
       }
     }
   },
+  "css": {
+    "parser": {
+      "cssModules": false,
+      "tailwindDirectives": true
+    }
+  },
+  "files": {
+    "ignoreUnknown": false
+  },
   "formatter": {
     "enabled": true,
     "indentStyle": "space",
@@ -45,7 +54,16 @@
     "rules": {
       "a11y": { "recommended": true },
       "complexity": { "recommended": true },
-      "correctness": { "recommended": true },
+      "correctness": {
+        "noUnusedImports": {
+          "fix": "safe",
+          "level": "error"
+        },
+        "noUnusedVariables": {
+          "level": "error"
+        },
+        "recommended": true
+      },
       "performance": { "recommended": true },
       "recommended": true,
       "security": { "recommended": true },
